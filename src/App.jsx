@@ -4,6 +4,7 @@ import { portfolioData } from "./data/portfolioData";
 import { useAmbientSound } from "./hooks/useAmbientSound";
 import { useLenis } from "./hooks/useLenis";
 import Preloader from "./components/Preloader";
+import CustomCursor from "./components/CustomCursor";
 import Navbar from "./components/Navbar";
 import CorridorWorld3D from "./components/CorridorWorld3D";
 import TunnelHUD from "./components/TunnelHUD";
@@ -116,6 +117,7 @@ export default function App() {
     <MotionConfig reducedMotion="user">
       <div className="relative">
         <Preloader name={portfolioData.brand.name} onDone={handlePreloaderDone} />
+        <CustomCursor />
 
         {/* Fixed Full-Viewport 3D Corridor Engine */}
         <CorridorWorld3D
