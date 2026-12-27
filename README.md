@@ -102,7 +102,7 @@ npm run build
 ## Connect
 
 - **Live Portfolio:** [https://talha-portfolio-2.vercel.app/](https://talha-portfolio-2.vercel.app/)
-- **LinkedIn:** [Add your LinkedIn URL]
-- **Email:** [Add your email]
+- **LinkedIn:** (https://www.linkedin.com/in/talhazubair212/)
+- **Email:** [zubairtalha@gmail.com]
 
 *Best viewed on desktop for the full 3D experience.*
