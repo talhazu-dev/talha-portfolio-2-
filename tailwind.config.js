@@ -1,0 +1,55 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ["./index.html", "./src/**/*.{js,jsx,ts,tsx}"],
+  theme: {
+    extend: {
+      fontFamily: {
+        sans: ["var(--font-sans)"],
+        display: ["var(--font-sans)"],
+        mono: ["var(--font-mono)"],
+      },
+      colors: {
+        paper: "var(--paper)",
+        "paper-high": "var(--paper-high)",
+        haze: "var(--haze)",
+        ink: "var(--ink)",
+        graphite: "var(--graphite)",
+        silver: "var(--silver)",
+        blue: "var(--blue)",
+        warm: "var(--warm)",
+        bg: "var(--bg)",
+        fg: "var(--fg)",
+        "fg-soft": "var(--fg-soft)",
+        "fg-faint": "var(--fg-faint)",
+        line: "var(--line)",
+        "line-strong": "var(--line-strong)",
+        surface: "var(--surface)",
+        "surface-solid": "var(--surface-solid)",
+        mist: "var(--mist)",
+        accent: "var(--accent)",
+        "accent-ink": "var(--accent-ink)",
+        plate: "var(--plate)",
+        "plate-fg": "var(--plate-fg)",
+        "plate-soft": "var(--plate-soft)",
+        "plate-line": "var(--plate-line)",
+      },
+      fontSize: {
+        "step--1": "var(--step--1)",
+        "step-0": "var(--step-0)",
+        "step-1": "var(--step-1)",
+        "step-2": "var(--step-2)",
+        "step-3": "var(--step-3)",
+        "step-4": "var(--step-4)",
+      },
+      borderRadius: {
+        s: "var(--radius-s)",
+        m: "var(--radius-m)",
+        l: "var(--radius-l)",
+      },
+      boxShadow: {
+        elevated: "var(--shadow)",
+      },
+    },
+  },
+  plugins: [],
+};
